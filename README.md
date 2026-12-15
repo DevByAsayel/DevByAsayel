@@ -100,12 +100,28 @@ Umm Al-Qura University — 2026
 - Asset inventory and lifecycle assessment
 
 ---
-
 ## Education | التعليم
 
 **Bachelor's Degree in Cybersecurity**
 
 Umm Al-Qura University
+
+---
+
+## Certifications & Credentials | الشهادات والاعتمادات
+
+### Completed / Earned
+
+- **Cooperative Training Certificate**  
+  *Umm Al-Qura University — Cybersecurity Cooperative Training*
+
+### In Progress / Planned
+
+- **eJPT**  
+  *Junior Penetration Tester*
+
+- **CompTIA Security+**  
+  *Security Certification*
 
 ---
 

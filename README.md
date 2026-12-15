@@ -75,6 +75,41 @@ Data governance and information protection.
   <img src="assets/skills.svg" width="100%" alt="Technical Skills">
 </p>
 
+<div align="center">
+
+## My Technical Arsenal
+
+*The tools behind my cybersecurity journey.*
+
+### Security Operations & Defense
+
+![Exabeam](https://img.shields.io/badge/Exabeam-241521?style=flat-square)
+![Vectra AI](https://img.shields.io/badge/Vectra_AI-241521?style=flat-square)
+![Palo Alto](https://img.shields.io/badge/Palo_Alto-241521?style=flat-square&logo=paloaltonetworks&logoColor=orange)
+
+### Penetration Testing & Investigation
+
+<img src="https://skillicons.dev/icons?i=kali,linux&theme=dark" />
+
+<br>
+
+![Nmap](https://img.shields.io/badge/Nmap-241521?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-241521?style=flat-square&logo=burpsuite&logoColor=orange)
+![Wireshark](https://img.shields.io/badge/Wireshark-241521?style=flat-square&logo=wireshark&logoColor=white)
+
+### Infrastructure & Automation
+
+<img src="https://skillicons.dev/icons?i=windows,powershell,bash,git,github&theme=dark" />
+
+<br>
+
+![VMware](https://img.shields.io/badge/VMware-241521?style=flat-square&logo=vmware)
+![GNS3](https://img.shields.io/badge/GNS3-241521?style=flat-square)
+
+</div>
+
+---
+
 ---
 
 ## Experience | الخبرات

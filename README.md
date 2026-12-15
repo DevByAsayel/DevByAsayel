@@ -2,17 +2,9 @@
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Asaeyl Wali">
 </p>
-
-<div align="center">
-
-# Asaeyl Wali | أصايل والي
-
-### Cybersecurity · Security Operations · Network Security
-
-*Learn. Investigate. Protect.*
-
-</div>
-
+<p align="center">
+  <img src="assets/intro.svg" width="100%" alt="Cybersecurity Terminal">
+</p>
 ---
 
 ## About Me | نبذة عني

@@ -1,4 +1,4 @@
-<img width="901" height="335" alt="image" src="https://github.com/user-attachments/assets/1c661c72-351f-4444-945b-800b9a3f0977" />
+
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Asaeyl Wali">
 </p>
@@ -76,12 +76,14 @@ Data governance and information protection.
 [Explore Project](https://github.com/DevByAsayel/SadaX-Data-Governance-Project)
 
 ---
+
 ## Technical Skills | المهارات التقنية
 
 <p align="center">
   <img src="assets/skills.svg" width="100%" alt="Technical Skills">
 </p>
 
+---
 
 ## Experience | الخبرات
 
@@ -128,4 +130,4 @@ Cybersecurity student passionate about protecting systems, investigating threats
 
 <p align="center">
   <img src="assets/signature.svg" width="100%" alt="Asaeyl Wali Animated Signature">
-</p> 
+</p>

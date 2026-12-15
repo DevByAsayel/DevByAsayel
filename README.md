@@ -5,17 +5,13 @@
 <p align="center">
   <img src="assets/intro.svg" width="100%" alt="Cybersecurity Terminal">
 </p>
----
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="About Me">
+</p>
 
-## About Me | نبذة عني
-
-Cybersecurity student at Umm Al-Qura University with hands-on experience in security operations, network security, incident investigation, and security testing.
-
-I am passionate about building secure environments, investigating cyber threats, and continuously developing my technical skills.
-
----
-
-## Selected Projects | المشاريع
+<p align="center">
+  <img src="assets/projects-heading.svg" width="100%" alt="Selected Projects">
+</p>
 
 ### Palo Alto Site-to-Site IPsec VPN
 

@@ -1,4 +1,4 @@
-
+<img width="901" height="335" alt="image" src="https://github.com/user-attachments/assets/1c661c72-351f-4444-945b-800b9a3f0977" />
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Asaeyl Wali">
 </p>
@@ -111,11 +111,21 @@ Data governance and information protection.
 
 ---
 
+## Contact | تواصل معي
 
-<div align="center">
+Cybersecurity student passionate about protecting systems, investigating threats, and continuous learning.
 
-**Asaeyl Wali**
+<p align="center">
+  <a href="https://github.com/DevByAsayel">
+    <img src="https://img.shields.io/badge/GitHub-800020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/asaeyl-m-wali-74332930a">
+    <img src="https://img.shields.io/badge/LinkedIn-800020?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
 
-*Securing today. Building tomorrow.*
+---
 
-</div>
+<p align="center">
+  <img src="assets/signature.svg" width="100%" alt="Asaeyl Wali Animated Signature">
+</p> 

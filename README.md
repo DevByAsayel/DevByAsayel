@@ -86,6 +86,9 @@ Data governance and information protection.
 ---
 
 ## Experience | الخبرات
+<p align="center">
+  <img src="assets/timeline.svg" width="100%" alt="Career Timeline">
+</p>
 
 **Cybersecurity Cooperative Training**
 

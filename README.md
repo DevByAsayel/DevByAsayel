@@ -82,48 +82,35 @@ Data governance and information protection.
   <img src="assets/skills.svg" width="100%" alt="Technical Skills">
 </p>
 
----
----
 
 ## Experience | الخبرات
+
 <p align="center">
   <img src="assets/timeline.svg" width="100%" alt="Career Timeline">
 </p>
 
-**Cybersecurity Cooperative Training**
-
-Umm Al-Qura University — 2026
-
-- Security monitoring and alert investigation
-- Network security and firewall policies
-- Security testing and technical documentation
-- Asset inventory and lifecycle assessment
+<p align="center">
+  <img src="assets/experience.svg" width="100%" alt="Cybersecurity Experience">
+</p>
 
 ---
+
 ## Education | التعليم
 
-**Bachelor's Degree in Cybersecurity**
-
-Umm Al-Qura University
+<p align="center">
+  <img src="assets/education.svg" width="100%" alt="Education">
+</p>
 
 ---
 
 ## Certifications & Credentials | الشهادات والاعتمادات
 
-### Completed / Earned
-
-- **Cooperative Training Certificate**  
-  *Umm Al-Qura University — Cybersecurity Cooperative Training*
-
-### In Progress / Planned
-
-- **eJPT**  
-  *Junior Penetration Tester*
-
-- **CompTIA Security+**  
-  *Security Certification*
+<p align="center">
+  <img src="assets/certifications.svg" width="100%" alt="Certifications">
+</p>
 
 ---
+
 
 <div align="center">
 

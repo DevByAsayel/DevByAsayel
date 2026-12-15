@@ -76,18 +76,13 @@ Data governance and information protection.
 [Explore Project](https://github.com/DevByAsayel/SadaX-Data-Governance-Project)
 
 ---
-
 ## Technical Skills | المهارات التقنية
 
-| Domain | Tools & Skills |
-| --- | --- |
-| Security Operations | Exabeam SIEM, Vectra AI |
-| Network Security | Palo Alto, IPsec, GNS3 |
-| Security Testing | Kali Linux, Nmap, Burp Suite |
-| Automation | PowerShell |
-| Virtualization | VMware |
-| Governance & Risk | NIST, Risk Assessment |
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Technical Skills">
+</p>
 
+---
 ---
 
 ## Experience | الخبرات

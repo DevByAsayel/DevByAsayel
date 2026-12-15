@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="Technical Arsenal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#160E19"/>
+      <stop offset="55%" stop-color="#2A1322"/>
+      <stop offset="100%" stop-color="#4A1730"/>
+    </linearGradient>
+
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B66A8A"/>
+      <stop offset="50%" stop-color="#F0B6CD"/>
+      <stop offset="100%" stop-color="#8E4F69"/>
+    </linearGradient>
+
+    <linearGradient id="glowLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F4BCD2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F4BCD2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F4BCD2" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .small{font: 700 11px 'Segoe UI', Arial, sans-serif; letter-spacing:2px; fill:#D99AB5;}
+      .title{font: 700 34px 'Georgia', serif; fill:#F7E6ED;}
+      .subtitle{font: italic 16px 'Segoe UI', Arial, sans-serif; fill:#E5C9D5;}
+      .section{font: 700 14px 'Segoe UI', Arial, sans-serif; letter-spacing:1px; fill:#F3DCE5;}
+      .tool{font: 600 15px 'Segoe UI', Arial, sans-serif; fill:#F7E6ED;}
+      .footer{font: 700 12px 'Segoe UI', Arial, sans-serif; letter-spacing:2px; fill:#D99AB5;}
+      .chip{fill:#2B1624; stroke:#8E4F69; stroke-width:1.2;}
+      .card{fill:rgba(255,255,255,0.03); stroke:url(#cardStroke); stroke-width:1.4;}
+      .iconStroke{stroke:#F1B8CD; stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round;}
+      .iconFill{fill:#F1B8CD;}
+    </style>
+  </defs>
+
+  <!-- background -->
+  <rect width="1000" height="560" rx="20" fill="url(#bg)"/>
+
+  <!-- subtle pattern -->
+  <g opacity="0.12">
+    <path d="M0 60H1000M0 120H1000M0 180H1000M0 240H1000M0 300H1000M0 360H1000M0 420H1000M0 480H1000" stroke="#E7AFC4" stroke-width="1"/>
+    <path d="M80 0V560M160 0V560M240 0V560M320 0V560M400 0V560M480 0V560M560 0V560M640 0V560M720 0V560M800 0V560M880 0V560M960 0V560" stroke="#E7AFC4" stroke-width="1"/>
+  </g>
+
+  <!-- heading -->
+  <text x="55" y="44" class="small">DEV BY ASAYEL / CYBER TOOLKIT</text>
+  <text x="55" y="92" class="title">Technical Arsenal</text>
+  <text x="55" y="120" class="subtitle">The tools behind my cybersecurity journey.</text>
+  <line x1="55" y1="142" x2="945" y2="142" stroke="#7C425C" stroke-width="1"/>
+
+  <!-- animated light sweep -->
+  <rect x="-180" y="138" width="180" height="8" fill="url(#glowLine)" filter="url(#softGlow)">
+    <animate attributeName="x" from="-180" to="1020" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- CARD 1 -->
+  <g transform="translate(55 170)">
+    <rect width="890" height="98" rx="16" class="card"/>
+
+    <!-- icon -->
+    <g transform="translate(22 26)">
+      <path d="M26 0l18 8v14c0 13-8 24-18 29C16 46 8 35 8 22V8l18-8z" class="iconStroke"/>
+      <path d="M18 24l6 6 11-13" class="iconStroke"/>
+    </g>
+
+    <text x="85" y="28" class="small">01 / SECURITY OPERATIONS &amp; DEFENSE</text>
+
+    <!-- chips -->
+    <g transform="translate(85 48)">
+      <rect x="0" y="0" rx="10" ry="10" width="120" height="32" class="chip"/>
+      <text x="60" y="21" text-anchor="middle" class="tool">Exabeam</text>
+
+      <rect x="136" y="0" rx="10" ry="10" width="120" height="32" class="chip"/>
+      <text x="196" y="21" text-anchor="middle" class="tool">Vectra AI</text>
+
+      <rect x="272" y="0" rx="10" ry="10" width="120" height="32" class="chip"/>
+      <text x="332" y="21" text-anchor="middle" class="tool">Palo Alto</text>
+    </g>
+  </g>
+
+  <!-- CARD 2 -->
+  <g transform="translate(55 286)">
+    <rect width="890" height="98" rx="16" class="card"/>
+
+    <!-- icon -->
+    <g transform="translate(24 28)">
+      <path d="M0 40h40" class="iconStroke"/>
+      <path d="M0 0l18 18-18 18" class="iconStroke"/>
+      <path d="M50 0L32 18l18 18" class="iconStroke"/>
+    </g>
+
+    <text x="85" y="28" class="small">02 / PENETRATION TESTING &amp; INVESTIGATION</text>
+
+    <g transform="translate(85 48)">
+      <rect x="0" y="0" rx="10" ry="10" width="120" height="32" class="chip"/>
+      <text x="60" y="21" text-anchor="middle" class="tool">Kali Linux</text>
+
+      <rect x="136" y="0" rx="10" ry="10" width="90" height="32" class="chip"/>
+      <text x="181" y="21" text-anchor="middle" class="tool">Nmap</text>
+
+      <rect x="242" y="0" rx="10" ry="10" width="120" height="32" class="chip"/>
+      <text x="302" y="21" text-anchor="middle" class="tool">Burp Suite</text>
+
+      <rect x="378" y="0" rx="10" ry="10" width="115" height="32" class="chip"/>
+      <text x="435.5" y="21" text-anchor="middle" class="tool">Wireshark</text>
+    </g>
+  </g>
+
+  <!-- CARD 3 -->
+  <g transform="translate(55 402)">
+    <rect width="890" height="110" rx="16" class="card"/>
+
+    <!-- icon -->
+    <g transform="translate(20 28)">
+      <rect x="4" y="4" width="20" height="20" rx="3" class="iconStroke"/>
+      <rect x="28" y="4" width="20" height="20" rx="3" class="iconStroke"/>
+      <rect x="16" y="28" width="20" height="20" rx="3" class="iconStroke"/>
+      <path d="M24 24l4 4M28 24l-4 4M16 38l-6 0M42 38l6 0" class="iconStroke"/>
+    </g>
+
+    <text x="85" y="28" class="small">03 / INFRASTRUCTURE &amp; AUTOMATION</text>
+
+    <g transform="translate(85 48)">
+      <rect x="0" y="0" rx="10" ry="10" width="90" height="32" class="chip"/>
+      <text x="45" y="21" text-anchor="middle" class="tool">GNS3</text>
+
+      <rect x="106" y="0" rx="10" ry="10" width="105" height="32" class="chip"/>
+      <text x="158.5" y="21" text-anchor="middle" class="tool">VMware</text>
+
+      <rect x="227" y="0" rx="10" ry="10" width="90" height="32" class="chip"/>
+      <text x="272" y="21" text-anchor="middle" class="tool">Linux</text>
+
+      <rect x="333" y="0" rx="10" ry="10" width="110" height="32" class="chip"/>
+      <text x="388" y="21" text-anchor="middle" class="tool">Windows</text>
+
+      <rect x="459" y="0" rx="10" ry="10" width="130" height="32" class="chip"/>
+      <text x="524" y="21" text-anchor="middle" class="tool">PowerShell</text>
+
+      <rect x="605" y="0" rx="10" ry="10" width="80" height="32" class="chip"/>
+      <text x="645" y="21" text-anchor="middle" class="tool">Git</text>
+
+      <rect x="701" y="0" rx="10" ry="10" width="110" height="32" class="chip"/>
+      <text x="756" y="21" text-anchor="middle" class="tool">GitHub</text>
+    </g>
+  </g>
+
+  <!-- animated pulse dots -->
+  <g filter="url(#softGlow)">
+    <circle cx="910" cy="54" r="4" fill="#F4BCD2">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="926" cy="54" r="4" fill="#F4BCD2">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="1.8s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="942" cy="54" r="4" fill="#F4BCD2">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="500" y="542" text-anchor="middle" class="footer">DEFEND · INVESTIGATE · AUTOMATE</text>
+</svg>
